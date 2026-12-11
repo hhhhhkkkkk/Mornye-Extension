@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-11T00:00:00Z",
+  "extensions": [
+    {
+      "id": "amazon",
+      "name": "amazon",
+      "display_name": "Amazon Music",
+      "version": "2.3.22-fa1",
+      "description": "Amazon Music metadata and downloads with per-track Dolby Atmos tags when provided by Amazon, complete release metadata, original artwork, lossless audio, and AC-4.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/amzn.sflx",
+      "sha256": "94d4eb204690ad629f2c3c8a39a471ff4739e9b1932af66538dfdde82c13fa34",
+      "category": "download",
+      "tags": [
+        "amazon",
+        "download",
+        "lossless",
+        "metadata",
+        "search"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "4.9.1"
+    },
+    {
+      "id": "apple-music",
+      "name": "apple-music",
+      "display_name": "Apple Music",
+      "version": "1.5.9-fa1",
+      "description": "Apple Music search, metadata and lyrics, with lossless, Dolby and AAC downloads.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/apple-music.sflx",
+      "sha256": "78f000a39da611f05d4c9b5c16cf84f57e493445f17ef7e66508e55b8c33d6df",
+      "category": "download",
+      "tags": [
+        "apple",
+        "download",
+        "metadata",
+        "lyrics",
+        "search"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "5.3.0"
+    },
+    {
+      "id": "beatport",
+      "name": "beatport",
+      "display_name": "Beatport",
+      "version": "1.0.3-fa1",
+      "description": "Beatport track, artist and release search, artist discographies, and original FLAC or AAC 256 kbps downloads.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/beatport.sflx",
+      "sha256": "922b8acbab8997cf6477932dd64a4411468e3a5a812fce8c827b441571e3fcb1",
+      "category": "download",
+      "tags": [
+        "beatport",
+        "flac",
+        "aac",
+        "metadata"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "5.3.0"
+    },
+    {
+      "id": "bugs-music",
+      "name": "bugs-music",
+      "display_name": "Bugs Music",
+      "version": "2.0.8-fa1",
+      "description": "Bugs Music metadata, artist catalogs, realtime/daily/weekly charts, genre charts, Music PD albums, and URL imports.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/bugs-music.sflx",
+      "icon_url": "https://raw.githubusercontent.com/mornyeapp/Mornye-Extension/main/icons/bugs-music.png",
+      "sha256": "99f2c8630ea945e39e8e566c441049bee1279d4b17733ec78d626a06f746cf23",
+      "category": "integration",
+      "tags": [
+        "bugs",
+        "korean",
+        "metadata",
+        "search",
+        "homefeed"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "3.0.1"
+    },
+    {
+      "id": "deezer",
+      "name": "deezer",
+      "display_name": "Deezer",
+      "version": "1.3.13-fa1",
+      "description": "Deezer metadata and lossless download provider with complete release, disc, barcode, credits, explicit, genre, rights, link, and high-resolution artwork metadata.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/deezer.sflx",
+      "sha256": "de9f767e8f6016a4d68d9a4e31cab8b12ff2b54eefdc2298a09ce23847f12803",
+      "category": "download",
+      "tags": [
+        "deezer",
+        "download",
+        "lossless",
+        "metadata",
+        "search"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "4.9.1"
+    },
+    {
+      "id": "genie-music",
+      "name": "genie-music",
+      "display_name": "Genie Music",
+      "version": "2.0.8-fa1",
+      "description": "Genie Music metadata, paginated artist catalogs, period TOP200 charts, genre charts, DJ playlists, and URL imports.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/genie-music.sflx",
+      "icon_url": "https://raw.githubusercontent.com/mornyeapp/Mornye-Extension/main/icons/genie-music.png",
+      "sha256": "4c3bc33be25b7820aea1dd55ec06baa33ccf7c2bd2fe752f2551bd7e71bc6895",
+      "category": "integration",
+      "tags": [
+        "genie",
+        "korean",
+        "metadata",
+        "search",
+        "homefeed"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "3.0.1"
+    },
+    {
+      "id": "jellyfin",
+      "name": "jellyfin",
+      "display_name": "Jellyfin",
+      "version": "1.1.2-fa1",
+      "description": "Use your own Jellyfin server as a search provider, download source, lyrics source and home feed.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/jellyfin.sflx",
+      "sha256": "a683251473d976dc6697f867f7cc17911014260a1c7862602d95b8e6dafffd9f",
+      "icon_url": "https://raw.githubusercontent.com/mornyeapp/Mornye-Extension/main/icons/jellyfin.png",
+      "category": "download",
+      "tags": [
+        "jellyfin",
+        "self-hosted",
+        "download",
+        "metadata",
+        "search",
+        "lyrics",
+        "homefeed"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "5.3.0"
+    },
+    {
+      "id": "jiosaavn",
+      "name": "jiosaavn",
+      "display_name": "JioSaavn",
+      "version": "1.0.11-fa1",
+      "description": "Search and download JioSaavn AAC tracks, with album, playlist, artist metadata and a home feed.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/jiosaavn.sflx",
+      "sha256": "e340a69e95027872c90707787da0a764f9237aefc8b3940e00f61a2e08d57916",
+      "icon_url": "https://raw.githubusercontent.com/mornyeapp/Mornye-Extension/main/icons/jiosaavn.png",
+      "category": "download",
+      "tags": [
+        "jiosaavn",
+        "metadata",
+        "search",
+        "homefeed",
+        "download"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "4.9.5"
+    },
+    {
+      "id": "melon-music",
+      "name": "melon-music",
+      "display_name": "Melon Music",
+      "version": "2.0.8-fa1",
+      "description": "Melon Music metadata, period and genre charts, HOT100, album and artist catalogs, DJ playlists, and URL imports.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/melon-music.sflx",
+      "icon_url": "https://raw.githubusercontent.com/mornyeapp/Mornye-Extension/main/icons/melon-music.png",
+      "sha256": "1359b6d184d6da678fa1b25a5024567ae95c0680bd89b6e128780591f353cae0",
+      "category": "integration",
+      "tags": [
+        "melon",
+        "korean",
+        "metadata",
+        "search",
+        "homefeed",
+        "playlist"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "3.0.1"
+    },
+    {
+      "id": "qobuz-web",
+      "name": "qobuz-web",
+      "display_name": "Qobuz",
+      "version": "1.2.30-fa1",
+      "description": "Qobuz metadata and download provider for Mornye with resilient album search and track recovery, complete release metadata, credits, multi-disc totals, and original artwork.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/qobuz-web.sflx",
+      "sha256": "d3cb3ef08cdb62560446532d75fcf1aeb7831f97c36ece358f991e87b42ebdd9",
+      "category": "download",
+      "tags": [
+        "qobuz",
+        "download",
+        "lossless",
+        "metadata",
+        "search"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "5.3.0"
+    },
+    {
+      "id": "soundcloud",
+      "name": "soundcloud",
+      "display_name": "SoundCloud",
+      "version": "1.0.17-fa1",
+      "description": "SoundCloud metadata and download provider. Search tracks, albums, playlists, artists. Downloads via direct SoundCloud streams.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/soundcloud.sflx",
+      "sha256": "a5a2ee2ed48cf27b8f6055a645e6261749415bda2dd00e0381ab28acc63751c8",
+      "category": "download",
+      "tags": [
+        "soundcloud",
+        "download",
+        "metadata",
+        "search"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "4.9.1"
+    },
+    {
+      "id": "spotify-web",
+      "name": "spotify-web",
+      "display_name": "Spotify Web",
+      "version": "1.10.7-fa1",
+      "description": "Spotify metadata provider for Mornye with complete native release, disc, catalog ID, credits, and artwork metadata plus guarded genre enrichment.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/spotify-web.sflx",
+      "sha256": "c667d28f383716c0d386e0da088d9baa170703728f4096978d43956804757005",
+      "category": "integration",
+      "tags": [
+        "spotify",
+        "web",
+        "streaming",
+        "homefeed"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "4.3.0"
+    },
+    {
+      "id": "tidal-web",
+      "name": "tidal-web",
+      "display_name": "Tidal",
+      "version": "1.2.20-fa1",
+      "description": "TIDAL metadata, search, and download provider for Mornye with complete release, credits, explicit, and disc metadata from TIDAL Web.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/tidal-web.sflx",
+      "sha256": "61dc117dc9aba7fa8346a240d18e2bf466d2e1e6f4107b4c39b9a65b23472518",
+      "category": "download",
+      "tags": [
+        "tidal",
+        "download",
+        "lossless",
+        "metadata",
+        "search"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "4.9.0"
+    },
+    {
+      "id": "ytmusic-spotiflac",
+      "name": "ytmusic-spotiflac",
+      "display_name": "YouTube Music",
+      "version": "2.4.10-fa1",
+      "description": "YouTube Music metadata and download provider with native album, artist, explicit, release, and song-credit metadata plus validated catalog enrichment.",
+      "download_url": "https://raw.githubusercontent.com/hhhhhkkkkk/Mornye-Extension/main/extensions/ytmusic-spotiflac.sflx",
+      "sha256": "7b1d949a81831f787652ee418b149e76e3c2cdc658d1da2d3942ead1d585d7d9",
+      "icon_url": "https://raw.githubusercontent.com/mornyeapp/Mornye-Extension/main/icons/ytmusic-spotiflac.jpg",
+      "category": "download",
+      "tags": [
+        "youtube",
+        "ytmusic",
+        "metadata",
+        "search",
+        "homefeed",
+        "download"
+      ],
+      "downloads": 0,
+      "updated_at": "2026-12-11T00:00:00Z",
+      "min_app_version": "4.5.1"
+    }
+  ]
+}
